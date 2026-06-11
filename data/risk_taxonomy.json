@@ -1,0 +1,22 @@
+{
+  "수익보장": {
+    "description": "수익률이나 금리를 확정적으로 보장하는 표현",
+    "default_severity": "HIGH"
+  },
+  "원금보장오인": {
+    "description": "원금 손실이 없다고 오인하게 만드는 표현",
+    "default_severity": "HIGH"
+  },
+  "비교우위": {
+    "description": "객관적 근거 없이 최고, 1등, 가장 좋은 등의 최상급 표현을 사용하는 경우",
+    "default_severity": "MEDIUM"
+  },
+  "과도한권유": {
+    "description": "고객의 상황을 고려하지 않고 가입을 압박하는 표현",
+    "default_severity": "MEDIUM"
+  },
+  "조건누락": {
+    "description": "우대금리, 수수료, 중도해지 조건 등 중요 조건을 누락하거나 단정하는 표현",
+    "default_severity": "MEDIUM"
+  }
+}

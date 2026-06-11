@@ -1,0 +1,3 @@
+# TODO: Add services for backend-spring, ai-server, frontend, postgres, chromadb.
+version: "3.9"
+services: {}
